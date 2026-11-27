@@ -20,4 +20,4 @@ My add-ons:
 - Convert `<div>` into semantic HTML for all of my add-ons’ repositories where applicable.
 - Use `about:addons`'s variables like background color instead of hardcoded values.
 - Remove all the unnecessary code comments because the functions' name already explained itself.
-- Once stable, optimize for performance.
+- Once stable, optimize for performance and follow PoLP.
